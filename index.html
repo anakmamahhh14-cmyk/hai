@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Iffah ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio src="lagu.mp3" id="lagu" preload="auto"></audio>
+  
+  <div class="bg">
+    <div id="page1" class="glass-container">
+      <img src="img/pesan.png" alt="Pesan" class="img-pesan" onclick="pindah(2)">
+      <p class="teks">Mau buka pesannya?</p>
+      <button class="btn-utama" onclick="pindah(2)">Buka ✨</button>
+    </div>
+
+    <div id="page2" class="glass-container hidden">
+      <img src="img/kaku.webp" alt="Kaku" class="img-display">
+      <p class="teks">Apakah benar ini dengan Iffah???</p>
+      <div class="opsi-col">
+        <button class="btn-opsi" onclick="pindah(3)">Iyaa.. aku Iffah</button>
+        <button class="btn-opsi" onclick="pindah(4)">Aku bukan Iffah</button>
+      </div>
+    </div>
+
+    <div id="page3" class="glass-container hidden">
+      <img src="img/gabut.webp" alt="Gabut" class="img-display">
+      <div class="scroll-teks">
+        <p>Hai semangat yaa 🌻✨<br><br>
+        Hari-hari mungkin nggak selalu mudah, tapi kamu lebih kuat dari yang kamu kira.<br><br>
+        Kalau capek, istirahat sebentar… bukan menyerah.<br><br>
+        Kalau gagal, belajar lagi… bukan berhenti.<br><br>
+        Ingat ya, setiap langkah kecil yang kamu ambil lagi bawa kamu pelan-pelan ke impianmu 💪<br><br>
+        Semangat terus, kamu pasti bisa! 🚀</p>
+      </div>
+      <button class="btn-utama" onclick="pindah(1)">Kembali 🔄</button>
+    </div>
+
+    <div id="page4" class="glass-container hidden">
+      <img src="img/matung.webp" alt="Matung" class="img-display">
+      <p class="teks">Eh... ini beneran bukan Iffah???</p>
+      <div class="opsi-col">
+        <button class="btn-opsi" onclick="pindah(3)">Hehe iya aku Iffah</button>
+        <button class="btn-opsi" onclick="pindah(5)">Serius aku bukan Iffah</button>
+      </div>
+    </div>
+
+    <div id="page5" class="glass-container hidden">
+      <img src="img/motor.png" alt="Motor" class="img-display">
+      <p class="teks">hmmm.. maap salah sambung yaaa</p>
+      <button class="btn-utama" onclick="pindah(6)">Kembali 🔄</button>
+    </div>
+
+    <div id="page6" class="glass-container hidden">
+      <img src="img/hpJatuh.gif" alt="HP Jatuh" class="img-display">
+      <p class="teks">Ngapain kembali... katanya bukan Iffah huuu...</p>
+      <div class="opsi-col">
+        <button class="btn-opsi" onclick="pindah(1)">Maaf aku boong 😢</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
